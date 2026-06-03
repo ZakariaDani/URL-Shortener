@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: urlshortener
+  datasource:
+    username: admin
+    password: admin
+    url: jdbc:postgresql://localhost:5432/mydb
+  jpa:
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8090
